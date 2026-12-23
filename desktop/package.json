@@ -5,7 +5,7 @@
   "version": "1.7.0",
   "description": "ascii字符画视频桌面图形版：每字符真彩帧数据，声音单独成一路",
   "main": "main.js",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --config electron-builder.yml"
@@ -15,7 +15,7 @@
     "ffprobe-static": "^3.1.0"
   },
   "devDependencies": {
-    "electron": "^33.0.0",
+    "electron": "^42.11.16",
     "electron-builder": "^25.1.8"
   }
 }
