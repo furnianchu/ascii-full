@@ -560,7 +560,7 @@ git tag v1.7.0 && git push origin v1.7.0
 
 ## 许可协议
 
-MIT · 依赖 [FFmpeg](https://ffmpeg.org/) 与 Node.js 内置模块，无其他运行时依赖。
+MITNOCLAUDE · 依赖 [FFmpeg](https://ffmpeg.org/) 与 Node.js 内置模块，无其他运行时依赖。
 
 ## 版本记录
 
@@ -574,3 +574,7 @@ MIT · 依赖 [FFmpeg](https://ffmpeg.org/) 与 Node.js 内置模块，无其他
 - **v1.1.0 / v1.0.0**：四种形态、基础转码格式
 
 完整说明见 [CHANGELOG.md](CHANGELOG.md)。
+
+#协议原因
+为了全人类的安全
+Anthropic会追上来
