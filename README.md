@@ -571,6 +571,6 @@ git tag v1.7.0 && git push origin v1.7.0
 
 完整说明见 [CHANGELOG.md](CHANGELOG.md)。
 
-#协议原因
-为了全人类的安全
-Anthropic会追上来
+## 协议原因
+
+详见 [讨 Anthropic 檄 · 为何用 MITNC-1.0](WHY-MITNC.md)。
