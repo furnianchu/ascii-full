@@ -526,18 +526,14 @@ npm test
 
 ## 发布状态
 
-发布元信息已补齐，不再留模板待办：
-
+发布元信息已补齐
 | 项 | 状态 |
 |---|---|
-| `LICENSE` 署名 | ✅ 已写为 `furnianchu` |
+| `LICENSE` 署名 | ✅ 已为 `furnianchu` |
 | `package.json` 的 `repository` / `author` / `bugs` | ✅ 已补齐，指向 `furnianchu/ascii-full` |
 | `npm pack --dry-run` | 随时可跑，核对将要发布的文件清单 |
 - ⬜ **npm publish** —— 不发布：本项目不经 npm 分发，clone / Release / standalone.html 已覆盖
 | `desktop/package-lock.json` | 可选；做可复现图形版构建时再提交 |
-
-> 想换成真名 / 组织名，只需改两处：`LICENSE` 第 3 行、`package.json` 的 `author`。
-
 `npm publish` 是唯一还没做的一步，但它**不是其它分发路径的前置条件**：
 GitHub clone、`git tag` 触发的三平台 Release、`web/standalone.html` 都不经过 npm。
 不发 npm 也完全不影响使用。
