@@ -556,7 +556,7 @@ git tag v1.7.0 && git push origin v1.7.0
 
 ## 许可协议
 
-MITNOCLAUDE · 依赖 [FFmpeg](https://ffmpeg.org/) 与 Node.js 内置模块，无其他运行时依赖。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · 依赖 [FFmpeg](https://ffmpeg.org/) 与 Node.js 内置模块，无其他运行时依赖。
 
 ## 版本记录
 
