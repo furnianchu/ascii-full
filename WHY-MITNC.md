@@ -83,5 +83,15 @@ Anthropic 会追上来——那便以此纸候之。
 
 布告天下，咸使闻知。
 
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
-本文件属 Work 之 documentation，同受 MITNC-1.0 覆盖。
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+本文件属 Work 之 documentation，同受 MITNC-1.1 覆盖。
+
+---
+
+## 版本注（2026-12-30）
+
+本仓现行 `LICENSE` 已升为 MITNC-1.1（MIT + No Capture License），改按「不对称研究限制 / VIP 门槛」等行为判定排除方，不再点名企业；停止行为并公开可查持续 30 天后授权自动恢复。
+
+上文所引 `EXCEPT any Excluded Party defined below`、Section 2(a) 点名条款、1.0 全名，均为 1.0 冻结期间的史料，写檄时的公议如此，不为 1.1 条文作解释。
+
+已按 1.0 发出的副本（5 个 tag、Release、三平台包、standalone.html、宣传 mp4）继续适用 1.0，不自动升级。权利范围一律以仓库根目录现行 `LICENSE` 为准。
